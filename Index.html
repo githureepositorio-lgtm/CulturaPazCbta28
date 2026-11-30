@@ -1,0 +1,492 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Álbum de fotografías</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+
+        body {
+            background-color: #f8f9fa;
+        }
+
+        /* Estilos de las imágenes */
+        .card-img-top {
+            height: 225px;
+            object-fit: cover;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        .card-img-top:hover {
+            transform: scale(1.03);
+        }
+
+        /* Imagen dentro del modal */
+        #imagenGrande {
+            max-height: 80vh;
+            width: 100%;
+            object-fit: contain;
+        }
+
+        .card {
+            height: 100%;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header>
+
+        <nav class="navbar navbar-dark bg-dark shadow">
+
+            <div class="container">
+
+                <a href="#" class="navbar-brand">
+                    <strong>Mi álbum de fotografías</strong>
+                </a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+
+        <section class="py-5 text-center container">
+
+            <h1 class="fw-light">Galería de imágenes</h1>
+
+            <p class="lead text-body-secondary">
+                Haz clic sobre cualquiera de las fotografías
+                para visualizarla en tamaño grande.
+            </p>
+
+        </section>
+
+
+        <!-- GALERÍA -->
+        <div class="container pb-5">
+
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4">
+
+
+                <!-- TARJETA 1 -->
+                <div class="col">
+
+                    <div class="card shadow-sm">
+
+                        <img
+                            src="Imegenes\f02b053b-3d1e-417c-a89d-dc66470eef01.jpg"
+                            class="card-img-top"
+                            alt="Cartel de cultura de paz"
+                        >
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">Cultura de paz</h5>
+
+                            <p class="card-text">
+                                Cartel relacionado con la cultura de paz.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- TARJETA 2 -->
+                <div class="col">
+
+                    <div class="card shadow-sm">
+
+                        <img
+                            src="Imegenes\c9d5ee20-daf9-4362-a805-45756e0af557.jpg"
+                            class="card-img-top"
+                            alt="Fotografía 2"
+                        >
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">Cartel De La Comunidad</h5>
+
+                            <p class="card-text">
+                            Una comunidad justa es aquella donde todos tienen voz, los mismos derechos y la oportunidad de vivir con dignidad.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- TARJETA 3 -->
+                <div class="col">
+
+                    <div class="card shadow-sm">
+
+                        <img
+                            src="Imegenes\b5658939-8452-4fca-8699-f3823d263572.jpg"
+                            class="card-img-top"
+                            alt="Fotografía 3"
+                        >
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">Cartel De La Justicia</h5>
+
+                            <p class="card-text">
+                                La justicia no siempre llega rápido, pero siempre debe luchar por la verdad y la igualdad.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- TARJETA 4 -->
+                <div class="col">
+
+                    <div class="card shadow-sm">
+
+                        <img
+                            src="Imegenes\aecae4e8-b336-444d-811d-b54f3a103917.jpg"
+                            class="card-img-top"
+                            alt="Fotografía 4"
+                        >
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">Comunidad de canatlan</h5>
+
+                            <p class="card-text">
+                            Canatlán es una comunidad que se fortalece con la unión, el respeto y la justicia, donde el bienestar de todos es el progreso de cada uno.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- TARJETA 5 -->
+                <div class="col">
+
+                    <div class="card shadow-sm">
+
+                        <img
+                            src="Imegenes\18463200-b110-4266-9861-0197bfeb2273.jpg"
+                            class="card-img-top"
+                            alt="Fotografía 5"
+                        >
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">Cartel De Paz</h5>
+
+                            <p class="card-text">
+                            Cartel Relacionado a la Paz
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- TARJETA 6 -->
+                <div class="col">
+
+                    <div class="card shadow-sm">
+
+                        <img
+                            src="Imegenes\14997683-f046-4f55-b87c-9e7517651f7d.jpg"
+                            class="card-img-top"
+                            alt="Fotografía 6"
+                        >
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">Cartel de Tradiciones Mexicanas</h5>
+
+                            <p class="card-text">
+                            Mexico conserva una gran variedad de tradiciones
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="col">
+
+                    <div class="card shadow-sm">
+
+                        <img
+                            src="Imegenes\9d77be20-5786-47d5-afd3-d4768a53dd9e.jpg"
+                            class="card-img-top"
+                            alt="Fotografía 7"
+                        >
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">Cartel Sobre La Etica y La Moral</h5>
+
+                            <p class="card-text">
+                            La etica y la moral son valores fundamentales en las personas
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+             <div class="col">
+
+                    <div class="card shadow-sm">
+
+                        <img
+                            src="Imegenes\11e496d1-7e0f-42b7-9804-b7b3873fc135.jpg"
+                            class="card-img-top"
+                            alt="Fotografía 8"
+                        >
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">Cartel De Paz</h5>
+
+                            <p class="card-text">
+                            La paz es fundamental para un lugar con armonia y tranquilidad.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+             <div class="col">
+
+                    <div class="card shadow-sm">
+
+                        <img
+                            src="Imegenes\7bd638ce-5313-4334-9d29-f518428347f3.jpg"
+                            class="card-img-top"
+                            alt="Fotografía 9"
+                        >
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">Cartel de Valores</h5>
+
+                            <p class="card-text">
+                                Los valores en las personas muetran su interior
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                 <div class="col">
+
+                    <div class="card shadow-sm">
+
+                        <img
+                            src="Imegenes\6df98509-6324-479b-a78c-79b9fbef8644.jpg"
+                            class="card-img-top"
+                            alt="Fotografía 10"
+                        >
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">Cartel Del Cbta 28</h5>
+
+                            <p class="card-text">
+                            El Centro De Bachillerato Tecnologico Agropecuario Numero 28, Destaca
+                            por su calidad como plantel, alumnos y desarrollo.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                 <div class="col">
+
+                    <div class="card shadow-sm">
+
+                        <img
+                            src="Imegenes\5d310fe1-296d-4f45-a891-fbfc23463b7a.jpg"
+                            class="card-img-top"
+                            alt="Fotografía 11"
+                        >
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">Cartel Sobre La Etica</h5>
+
+                            <p class="card-text">
+                            La ética es el camino que nos guía a actuar con respeto,
+                             honestidad y responsabilidad para construir una mejor comunidad.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                 <div class="col">
+
+                    <div class="card shadow-sm">
+
+                        <img
+                            src="Imegenes\1f2d04a4-5b53-4afe-94ea-da16aa768730.jpg"
+                            class="card-img-top"
+                            alt="Fotografía 12"
+                        >
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">Cartel De La Moral</h5>
+
+                            <p class="card-text">
+                            La moral es el reflejo de nuestros valores, que nos enseña
+                            a distinguir entre el bien y el mal para convivir en armonía y respeto.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                 <div class="card shadow-sm">
+
+                        <img
+                            src="Imegenes\0f1688a6-3694-4329-b49e-6594312c0a16.jpg"
+                            class="card-img-top"
+                            alt="Fotografía 13"
+                        >
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">Cartel de La Justicia</h5>
+
+                            <p class="card-text">
+                            La justicia comienza cuando aprendemos a respetar los derechos de los demás y
+                            tratamos a todas las personas con igualdad y dignidad.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                  <div class="card shadow-sm">
+
+                        <img
+                            src="Imegenes\0f1688a6-3694-4329-b49e-6594312c0a16.jpg"
+                            class="card-img-top"
+                            alt="Fotografía 13"
+                        >
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">Cartel de La Justicia</h5>
+
+                            <p class="card-text">
+                            La justicia comienza cuando aprendemos a respetar los derechos de los demás y
+                            tratamos a todas las personas con igualdad y dignidad.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+    </div>
+    </div>
+    </main>
+
+
+    <!-- BOOTSTRAP JAVASCRIPT -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+    <!-- JAVASCRIPT PARA ABRIR LAS IMÁGENES -->
+    <script>
+
+        // Seleccionar todas las imágenes de las tarjetas
+        const imagenes = document.querySelectorAll('.card-img-top');
+
+        // Obtener la imagen que aparecerá dentro del modal
+        const imagenGrande = document.getElementById('imagenGrande');
+
+        // Obtener el modal
+        const elementoModal = document.getElementById('modalImagen');
+
+        // Crear el objeto modal de Bootstrap
+        const modal = new bootstrap.Modal(elementoModal);
+
+
+        // Recorrer todas las imágenes
+        imagenes.forEach(function(imagen) {
+
+            // Detectar cuando se hace clic en una imagen
+            imagen.addEventListener('click', function() {
+
+                // Obtener la ruta de la imagen seleccionada
+                let rutaImagen = this.src;
+
+                // Asignar la ruta a la imagen grande
+                imagenGrande.src = rutaImagen;
+
+                // Mostrar el modal
+                modal.show();
+
+            });
+
+        });
+
+
+        // Limpiar la imagen cuando se cierre el modal
+        elementoModal.addEventListener('hidden.bs.modal', function() {
+
+            imagenGrande.src = "";
+
+        });
+
+    </script>
+
+</body>
+
+</html>
